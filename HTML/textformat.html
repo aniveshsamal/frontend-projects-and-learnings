@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Text Formatting Examples</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <style>
+        body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; padding: 24px; line-height:1.6; }
+        section { margin-bottom: 20px; }
+        pre { background:#f4f4f4; padding:12px; border-radius:6px; overflow:auto; }
+        code { background:#eee; padding:2px 6px; border-radius:4px; }
+    </style>
+</head> 
+<body>
+    <h1>HTML Text Formatting Tags</h1>
+
+    <section>
+        <h2>Inline emphasis</h2>
+        <p><strong>Strong</strong> (semantic importance) and <b>bold</b> (stylistic).</p>
+        <p><em>Emphasis</em> and <i>italic</i>.</p>
+        <p><u>Underlined</u>, <mark>highlighted</mark>, <small>fine print</small>.</p>
+        <p><del>Deleted text</del> and <ins>inserted text</ins>.</p>
+        <p><sub>H<sub>2</sub>O</sub> and <sup>E=mc<sup>2</sup></sup>.</p>
+    </section>
+
+    <section>
+        <h2>Code and keyboard</h2>
+        <p>Inline code: <code>const x = 1;</code> and keyboard: <kbd>Ctrl</kbd> + <kbd>S</kbd>.</p>
+        <p>Sample output: <samp>OK</samp> and variable name: <var>username</var>.</p>
+        <pre><code>// Preformatted block preserves whitespace
+function greet(name) {
+    return `Hello, ${name}!`;
+}
+</code></pre>
+    </section>
+
+    <section>
+        <h2>Quotations & citations</h2>
+        <p>Short quote: <q>To be, or not to be</q>.</p>
+        <blockquote cite="https://www.example.com">This is a longer quoted block — use &lt;blockquote&gt; for extended quotations.</blockquote>
+        <p>Source: <cite>The Example Book</cite> — abbreviation: <abbr title="HyperText Markup Language">HTML</abbr>.</p>
+    </section>
+
+    <section>
+        <h2>Miscellaneous</h2>
+        <p><time datetime="2026-01-05">Jan 5, 2026</time></p>
+        <p><del datetime="2025-12-31">Old price: $99</del> <ins datetime="2026-01-01">$79</ins></p>
+    </section>
+
+    <section>
+        <h2>Lists</h2>
+        <p>Unordered:</p>
+        <ul>
+            <li><b>Bold item</b></li>
+            <li><em>Emphasized item</em></li>
+            <li><code>Code item()</code></li>
+        </ul>
+        <p>Ordered:</p>
+        <ol>
+            <li>First</li>
+            <li>Second</li>
+        </ol>
+    </section>
+
+</body>
+</html>
